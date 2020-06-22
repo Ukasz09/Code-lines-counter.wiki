@@ -29,17 +29,17 @@
 - `--add-ignored [localization/file]<localization/file>...`
   - Add extra ignored files / directories to code_lines_counter <br/>
 
-(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
+_(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)_
 
 - `--remove-ignored [localization/file]<localization/file>...`
   - Remove extra ignored files / directories code_lines_counter <br/>
 
-(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
+_(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)_
 
 - `--show-ignored`
   - Show all extra ignored files / directories <br/>
 
-(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
+_(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)_
 
 **COPYRIGHT**
 - [MIT LICENCE](https://en.wikipedia.org/wiki/MIT_License), **Łukasz Gajerski** (https://github.com/Ukasz09)
