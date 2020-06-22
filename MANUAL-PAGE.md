@@ -15,32 +15,31 @@
   - Add new extension/extensions with corresponding language_name to config file.
 
 - `-r, --remove-lang [language_name][extension1]<extension2>...` <br/>
-   Remove extension/extensions with assigned language_name from config file.
+  - Remove extension/extensions with assigned language_name from config file.
 
-       `-l, --list`
-              Print all saved languages with assigned extensions, from config file
+- `-l, --list`
+  - Print all saved languages with assigned extensions, from config file
 
-       `-d, --dir [directory_path]`
-              Print report with lines of code for given directory with all sub-directories
+- `-d, --dir [directory_path]`
+  - Print report with lines of code for given directory with all sub-directories
 
-       `-h, --help`
-              Display this man page
+- `-h, --help`
+  - Display this man page
 
-       `--add-ignored [localization/file]<localization/file>...`
-              Add extra ignored files / directories to code_lines_counter
+- `--add-ignored [localization/file]<localization/file>...`
+  - Add extra ignored files / directories to code_lines_counter <br/>
 
-              (Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
+(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
 
-       `--remove-ignored [localization/file]<localization/file>...`
-              Remove extra ignored files / directories code_lines_counter
+- `--remove-ignored [localization/file]<localization/file>...`
+  - Remove extra ignored files / directories code_lines_counter <br/>
 
-              (Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
+(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
 
-        `--show-ignored`
-              Show all extra ignored files / directories
+- `--show-ignored`
+  - Show all extra ignored files / directories <br/>
 
-              (Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
+(Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
 
 **COPYRIGHT**
-       MIT LICENCE, Łukasz Gajerski (https://github.com/Ukasz09)
-```
+- MIT LICENCE, Łukasz Gajerski (https://github.com/Ukasz09)
