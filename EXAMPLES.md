@@ -1,4 +1,4 @@
-### Line counter report
+### Line counter report`
 ![counter_norm_img](/doc/images/counter_norm.png)
 ![counter_spec_img](/doc/images/counter_specific.png)
 
