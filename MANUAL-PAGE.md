@@ -11,8 +11,8 @@
 - Line counter exclude all stuff described in .gitignore files inside searched directory. By adding this file to viewed directory you can easly exclude files that you don't want to take into account during the counting If you want to exclude extra files without changing .gitignore files inside searched directories, you can easily to this by OPTION `--add-ignored`
 
 **OPTIONS**
-- `-a, --add-lang [language_name][extension1]<extension2>...` <br/>
-   Add new extension/extensions with corresponding language_name to config file.
+- `-a, --add-lang [language_name][extension1]<extension2>...`
+  - Add new extension/extensions with corresponding language_name to config file.
 
 - `-r, --remove-lang [language_name][extension1]<extension2>...` <br/>
    Remove extension/extensions with assigned language_name from config file.
