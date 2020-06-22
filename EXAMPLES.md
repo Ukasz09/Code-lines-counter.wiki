@@ -1,1 +1,9 @@
-![Template Image](https://cdn.pixabay.com/photo/2013/07/13/13/41/bash-161382_960_720.png)
+### Line counter report
+![counter_norm_img](/doc/images/counter_norm.png)
+![counter_spec_img](/doc/images/counter_specific.png)
+
+### Language extensions
+![extensions_img](/doc/images/extensions.png)
+
+### Additional ignored files
+![ignored_img](/doc/images/ignored.png)
