@@ -1,7 +1,5 @@
-## MAN PAGE
-
 **NAME** <br/>
-       `code_lines_counter` - generate summary of written lines of code (and not only)
+- `code_lines_counter` - generate summary of written lines of code (and not only)
 
 **SYNOPSIS**
        `code_lines_counter [OPTIONS]`
