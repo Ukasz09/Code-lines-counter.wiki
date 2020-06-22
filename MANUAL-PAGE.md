@@ -1,14 +1,14 @@
-**NAME** <br/>
+**NAME** 
 - `code_lines_counter` - generate summary of written lines of code (and not only)
 
 **SYNOPSIS**
-       `code_lines_counter [OPTIONS]`
+- `code_lines_counter [OPTIONS]`
 
 **DESCRIPTION**
-       `code_lines_counter`  is  a  simple  tool used to generate report about written lines of code, in every language (from config file), found in given directory with all sub-directories
+- `code_lines_counter`  is  a  simple  tool used to generate report about written lines of code, in every language (from config file), found in given directory with all sub-directories
 
 **REMARKS**
-       Line counter exclude all stuff described in .gitignore files inside searched directory. By adding this file to viewed directory you can easly exclude files that you don't want to take into account during the counting If you want to exclude extra files without changing .gitignore files inside searched directories, you can easily to this by OPTION `--add-ignored`
+- Line counter exclude all stuff described in .gitignore files inside searched directory. By adding this file to viewed directory you can easly exclude files that you don't want to take into account during the counting If you want to exclude extra files without changing .gitignore files inside searched directories, you can easily to this by OPTION `--add-ignored`
 
 **OPTIONS**
        `-a, --add-lang [language_name][extension1]<extension2>...`
