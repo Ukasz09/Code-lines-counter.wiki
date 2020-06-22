@@ -1,5 +1,4 @@
-code_lines_counter()   
-                                                                                                                               
+``` bash
 NAME
        code_lines_counter - generate summary of written lines of code (and not only)
 
@@ -48,3 +47,4 @@ OPTIONS
 
 COPYRIGHT
        MIT LICENCE, Łukasz Gajerski (https://github.com/Ukasz09)
+```
