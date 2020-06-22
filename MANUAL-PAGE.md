@@ -42,4 +42,4 @@
 (Take into consideration that code_lines_counter automatically exclude all files / localizations from .gitignore files inside searched directory !)
 
 **COPYRIGHT**
-- MIT LICENCE, Łukasz Gajerski (https://github.com/Ukasz09)
+- ([MIT LICENCE](https://en.wikipedia.org/wiki/MIT_License), **Łukasz Gajerski** (https://github.com/Ukasz09)
