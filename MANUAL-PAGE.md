@@ -5,7 +5,7 @@
 - `code_lines_counter [OPTIONS]`
 
 **DESCRIPTION**
-- `code_lines_counter`  is a simple tool used to generate report about written lines of code for given directory, with all sub-directories
+- `code_lines_counter` - generate report about written lines of code and comments, with ommiting empty lines, for given directory and all sub-directories
 
 **REMARKS**
 - Line counter exclude all stuff described in _.gitignore_ files inside processed directory. In case of excluding files that you don't want to take into account during the counting, you need to add it to this _.gitignore_ files or you can just add excludeed localizations by using _OPTION_ `--add-ignored`
